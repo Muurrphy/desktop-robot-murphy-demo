@@ -13,7 +13,9 @@
 
 ## Repository scope
 
-This repository hosts the public portfolio, video pages and media. The two open-source projects are **Bibliothecary** and **Bipu**, maintained in their own repositories above. Their READMEs document setup and current implementation status.
+This repository hosts the public portfolio, video pages and media. The current versions of [Bibliothecary](https://github.com/Muurrphy/bibliothecary/blob/main/LICENSE) and [Bipu](https://github.com/Muurrphy/bipu/blob/main/LICENSE) use PolyForm Noncommercial 1.0.0. Commercial uses beyond the permitted purposes require separate written permission.
+
+Original site text, artwork, photos and videos are © Murphy. All rights reserved. Commercial reuse requires separate written permission. Third-party materials retain their own terms. The linked software projects have separate licenses. In particular, the character artwork, mouth illustrations and demo footage on these pages are outside the software licenses.
 
 Existing `?project=margin` and `?emotion=` links remain compatible. Full résumé and portfolio PDFs with contact details are kept separately for applications.
 

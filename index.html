@@ -31,7 +31,7 @@ const P={
   arm:{n:'02',name:'Bipu',poster:'expressions/bipu-pet-demo.jpg',href:'expressions/?mode=pet',
     intro:'基于 SO-101 和 Jev，通过 Telegram 接收消息，以动作和电子叫声反馈。',meta:'宠物模式 / 编排模式',dur:'两种模式'},
   margin:{n:'03',name:'The Librarian 图书管理员',href:'?project=margin',poster:'librarian-20261009.jpg',src:'librarian-20261009.mp4',vertical:true,
-    intro:'住在 Telegram 里的 AI 图书管理员。',cap:'本视频展示 V1.0，项目目前已进入 2.0 阶段，新增长篇书籍阅读模式。',link:['https://github.com/Muurrphy/bibliothecary','开源代码'],meta:'中文演示 · 3 分 05 秒',dur:'3 分 05 秒'}
+    intro:'住在 Telegram 里的 AI 图书管理员。',cap:'本视频展示 V1.0，项目目前已进入 2.0 阶段，新增长篇书籍阅读模式。',link:['https://github.com/Muurrphy/bibliothecary','源码（非商业许可）'],meta:'中文演示 · 3 分 05 秒',dur:'3 分 05 秒'}
 };
 const main=document.getElementById('main');
 const key=new URLSearchParams(location.search).get('project');
@@ -43,7 +43,7 @@ if(!P[key]||key==='arm'){
 }else if(P[key].placeholder){
   document.title=P[key].name+' · Murphy';
   document.querySelector(`nav a[data-p="${key}"]`)?.setAttribute('aria-current','page');
-  main.innerHTML=`<section class="lead"><div class="eyebrow">03 / The Librarian</div><h1>${esc(P[key].name)}</h1><p>${esc(P[key].intro)}</p></section><div class="video-placeholder vertical" aria-label="预留竖屏演示视频位置"><span>竖屏演示视频预留位</span></div><div class="links"><a href="portfolio/">作品集</a><a href="https://github.com/Muurrphy/bibliothecary">开源项目</a></div>`;
+  main.innerHTML=`<section class="lead"><div class="eyebrow">03 / The Librarian</div><h1>${esc(P[key].name)}</h1><p>${esc(P[key].intro)}</p></section><div class="video-placeholder vertical" aria-label="预留竖屏演示视频位置"><span>竖屏演示视频预留位</span></div><div class="links"><a href="portfolio/">作品集</a><a href="https://github.com/Muurrphy/bibliothecary">源码（非商业许可）</a></div>`;
 }else{
   const p=P[key];
   document.title=p.name+' · Murphy';
